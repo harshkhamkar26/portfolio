@@ -316,7 +316,63 @@ export const projects: Project[] = [
     github: "https://github.com/harshkhamkar26/vani_ai_assistant",
     demoUrl: "https://vani-ai-companion.vercel.app/",
     status: "Research in progress",
+  },
+  {
+    slug: "sportsperson-of-the-year",
+    title: "Sportsperson of the Year",
+    subtitle: "Sports Recognition Platform · Next.js · Prisma · Authentication",
+    domain: "Full-Stack Product Engineering",
+    category: "Full-Stack Engineering",
+    description: "A web application for a sportsperson recognition workflow. The repository documents a Next.js Pages Router application using Prisma ORM and NextAuth, with SQLite for local development and guidance for a PostgreSQL production setup.",
+    tags: ["Next.js", "Prisma", "NextAuth", "SQLite", "PostgreSQL"],
+    metrics: [],
+    technologies: ["Next.js", "React", "Prisma", "NextAuth", "SQLite", "PostgreSQL"],
+    challenges: [
+      "Supporting a structured recognition workflow with authenticated administration.",
+      "Keeping local development setup straightforward while documenting a path to a hosted relational database."
+    ],
+    solutions: [
+      "Built the application around Next.js, Prisma ORM, and NextAuth.",
+      "Documented local SQLite setup and migration steps for a PostgreSQL deployment."
+    ],
+    results: [
+      "A public web application is linked from the project."
+    ],
+    featured: true,
+    accent: "#ffd23a",
+    accentRgb: "255, 210, 58",
+    github: "https://github.com/harshkhamkar26/sportsperson-of-the-year-nextjs",
+    demoUrl: "https://sportsperson-of-the-year-nextjs.vercel.app/home",
+    status: "Implemented",
+  },
+  {
+    slug: "uai-sports-club-digital-headquarters",
+    title: "UAI Sports Club — Digital Headquarters",
+    subtitle: "Phase 1 Research · Information Architecture · Data Model · Security Planning",
+    domain: "Sports Technology & Product Design",
+    category: "Full-Stack Engineering",
+    description: "A product-planning repository for a digital headquarters for Universal AI University Sports Club. The current Phase 1 deliverables cover benchmark research, sitemap and route planning, user journeys, a proposed PostgreSQL data model with row-level security, and open questions for stakeholder sign-off.",
+    tags: ["Sports Technology", "Product Architecture", "Next.js", "TypeScript", "Supabase", "PostgreSQL"],
+    metrics: [],
+    technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Supabase", "PostgreSQL"],
+    challenges: [
+      "Defining a reliable information architecture for public club history, member services, alumni, sports events, and administration.",
+      "Separating verified club information from sample or unapproved content and defining access controls for private workflows."
+    ],
+    solutions: [
+      "Documented research findings, routes, user journeys, and a proposed relational data model.",
+      "Established product principles for factual accuracy, traceable sample data, privacy, and role-based access."
+    ],
+    results: [
+      "Phase 1 research and planning documentation is available; subsequent design and implementation phases remain future work."
+    ],
+    featured: false,
+    accent: "#3ad7ff",
+    accentRgb: "58, 215, 255",
+    github: "https://github.com/harshkhamkar26/sports_club_uai",
+    status: "Research in progress",
   }
+
 ];
 
 export function getProject(slug: string): Project | undefined {
