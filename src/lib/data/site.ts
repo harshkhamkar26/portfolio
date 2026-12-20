@@ -261,8 +261,8 @@ export const experiences = [
     badge: "Industry Internship",
     color: "#9dfc3f",
     highlights: [
-      "Worked with Python and machine-learning libraries including Scikit-learn as part of technology and innovation work."
-      "Worked on data handling and visualization alongside software development tasks."
+      "Worked with Python and machine-learning libraries including Scikit-learn as part of technology and innovation work.",
+      "Worked on data handling and visualization alongside software development tasks.",
       "Developed frontend interfaces using HTML, CSS, JavaScript, and React."
     ]
   },
