@@ -1,7 +1,7 @@
 export const siteConfig = {
   name: "Harsh Khamkar",
-  title: "AI/ML Engineer · Data Science Researcher · Enterprise Analytics",
-  tagline: "Building explainable machine-learning systems, evidence-grounded AI agents and data-driven analytical solutions for complex financial and business problems.",
+  title: "Data Science Undergraduate · Applied AI & ML · Research",
+  tagline: "Exploring explainable machine learning, evidence-grounded AI applications, and data-driven software systems through research and practical projects.",
   location: "Mumbai, Maharashtra, India",
   coords: "",
   email: "harshkhamkar26@gmail.com",
