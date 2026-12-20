@@ -76,7 +76,7 @@ export const tracks: TechnicalTrack[] = [
     ink: "#0f1a07",
     line: "Developing transparent ML models through rigorous statistical benchmarking, Bayesian hyperparameter optimization with Optuna, and TreeSHAP/KernelSHAP attribution auditing.",
     skills: ["TreeSHAP & KernelSHAP", "Optuna Bayesian Tuning", "SMOTE-NC Resampling", "Scikit-Learn", "Cost-Sensitive Thresholds", "Class Imbalance"],
-    applications: ["Transparent Credit & Risk Scoring", "Hyperparameter Space Sensitivity Auditing", "Zero-Leakage Student Performance Blueprints"],
+    applications: ["Imbalanced tabular classification", "Hyperparameter sensitivity analysis", "Leakage-aware student outcome modelling"],
     relatedProjects: [
       { name: "Explainable Hyperparameter Optimization (Journal)", slug: "hyperparameter-optimization-xai" },
       { name: "Student Performance Prediction (Conference)", slug: "student-performance-xai" }
@@ -91,8 +91,8 @@ export const tracks: TechnicalTrack[] = [
     accent: "#ff6a1a",
     ink: "#1d0c02",
     line: "Applying SQL, data preparation, business-intelligence tools, and dashboarding to turn operational data into clear business reporting.",
-    skills: ["Power BI (DAX)", "Zoho Analytics", "SQL Pipeline Optimization", "Star Schema Dimensional Modeling", "Pandas & NumPy", "AiSensy Automation"],
-    applications: ["Executive KPI Cockpits", "Financial Reconciliation Dashboards", "Operational SLA Monitoring", "Automated WhatsApp Reporting"],
+    skills: ["Power BI", "Zoho Analytics", "SQL Queries", "Data Preparation", "Pandas & NumPy", "AiSensy Workflow Exploration"],
+    applications: ["Business KPI dashboards", "Sales and operational reporting", "Data quality and preparation", "Workflow automation exploration"],
     relatedProjects: [
       { name: "Enterprise BI & Data Operations", slug: "data-analytics-projects" }
     ],
