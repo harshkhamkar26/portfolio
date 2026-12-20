@@ -32,7 +32,7 @@ export function StationBadge({
         className="h-1.5 w-1.5 rounded-full"
         style={{ backgroundColor: accentColor }}
       />
-      <span>STATION {stationNo} // {title}</span>
+      <span>STATION {stationNo} {"//"} {title}</span>
     </div>
   );
 }
