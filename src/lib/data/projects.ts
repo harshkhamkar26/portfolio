@@ -56,17 +56,12 @@ export const projects: Project[] = [
   {
     slug: "data-analytics-projects",
     title: "Enterprise Data Analytics & BI Operations",
-    subtitle: "Choice India · 128,000+ Records · 11 Power BI Dashboards · Zoho Analytics",
+    subtitle: "Choice India Internship · SQL · Zoho Analytics · Power BI",
     domain: "Enterprise Analytics & Business Intelligence",
     category: "Data Analytics",
     description: "A portfolio workspace for data analytics and business-intelligence work. Relevant internship experience includes SQL-based analysis, Zoho Analytics reporting, dashboard work, and exploration of AiSensy workflow automation. This repository currently contains a short project overview rather than a complete public set of internship deliverables.",
     tags: ["Data Analytics", "Power BI", "SQL", "Zoho Analytics", "Choice India", "MakeMyTrip", "AiSensy"],
-    metrics: [
-      { label: "Dataset Scale", value: "~128,000 Records" },
-      { label: "Production Dashboards", value: "11 Views Deployed" },
-      { label: "Reporting Cadence", value: "~3 Reports / Week" },
-      { label: "Overhead Slashing", value: "40% Time Reduction" },
-    ],
+    metrics: [],
     technologies: ["Power BI", "DAX", "SQL", "Zoho Analytics", "Pandas", "AiSensy", "Excel VBA"],
     challenges: [
       "Cleansing and integrating disparate CRM, transactional travel records, and partner data streams with inconsistent schemas.",
@@ -189,12 +184,7 @@ export const projects: Project[] = [
     category: "Full-Stack Engineering",
     description: "A React and TypeScript/Vite frontend with an Express API starter for a university sports-management platform. The repository currently documents a responsive dashboard scaffold, sample fixture cards, and planned API/database workflows. Authentication, persistent CRUD, live results, and production standings are explicitly listed as future implementation work.",
     tags: ["Full-Stack", "Next.js", "TypeScript", "Tailwind CSS", "Tournament Engine"],
-    metrics: [
-      { label: "Active Student Reach", value: "1,200+ Students" },
-      { label: "Bracket Engine", value: "Live Dynamic Brackets" },
-      { label: "Frontend Stack", value: "Next.js 16 & React 19" },
-      { label: "Styling Engine", value: "Tailwind CSS v4" },
-    ],
+    metrics: [],
     technologies: ["Next.js", "React 19", "TypeScript", "Tailwind CSS", "Framer Motion", "REST APIs"],
     challenges: [
       "Handling concurrent score submissions and bracket reorganizations during high-intensity campus tournaments.",
@@ -211,7 +201,7 @@ export const projects: Project[] = [
     accent: "#ff6a1a",
     accentRgb: "255, 106, 26",
     github: "https://github.com/harshkhamkar26/uai-sports-club-platform",
-    status: "Implemented",
+    status: "Research in progress",
   },
   {
     slug: "bistro-cafe-management-system",
@@ -221,13 +211,8 @@ export const projects: Project[] = [
     category: "Full-Stack Engineering",
     description: "A café website and ordering experience with menu browsing, cart interactions, authentication endpoints, and a Node/Express backend. The repository README documents MongoDB/Mongoose persistence and JWT-based authentication; it does not establish a deployed point-of-sale or inventory-management system.",
     tags: ["Software Engineering", "Java", "Python", "MongoDB", "POS"],
-    metrics: [
-      { label: "Order Throughput", value: "Real-time POS" },
-      { label: "Backend Core", value: "Java & Python" },
-      { label: "Database", value: "Normalized MySQL" },
-      { label: "Architecture", value: "ACID Transactions" },
-    ],
-    technologies: ["Java", "Python", "MySQL", "HTML5", "CSS3", "JavaScript"],
+    metrics: [],
+    technologies: ["HTML5", "CSS3", "JavaScript", "Node.js", "Express", "MongoDB", "Mongoose"],
     challenges: [
       "Synchronizing inventory depletion with active orders to prevent stock disparities during rush periods.",
       "Designing atomic database transactions and an ergonomic cashier terminal interface."
@@ -258,7 +243,7 @@ export const projects: Project[] = [
       { label: "Analytics Stack", value: "Pandas & Seaborn" },
       { label: "Application", value: "Tactical Playbooks" },
     ],
-    technologies: ["Python", "Pandas", "Scikit-Learn", "Matplotlib", "Seaborn"],
+    technologies: ["Python", "Pandas", "Machine Learning", "Data Visualization"],
     challenges: [
       "Capturing non-box-score defensive impact and possession momentum in predictive game algorithms.",
       "Delivering reproducible feature sets for dynamic game pace variations."
