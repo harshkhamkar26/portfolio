@@ -74,7 +74,7 @@ export const projects: Project[] = [
     results: [
       "Public repository currently contains a project overview; internship deliverables are not published here."
     ],
-    featured: true,
+    featured: false,
     accent: "#ff6a1a",
     accentRgb: "255, 106, 26",
     github: "https://github.com/harshkhamkar26/-Data-Analytics-Projects",
@@ -192,7 +192,7 @@ export const projects: Project[] = [
     results: [
       "The current repository is an early scaffold. Its README distinguishes sample UI data from functionality planned for later implementation."
     ],
-    featured: true,
+    featured: false,
     accent: "#ff6a1a",
     accentRgb: "255, 106, 26",
     github: "https://github.com/harshkhamkar26/uai-sports-club-platform",
