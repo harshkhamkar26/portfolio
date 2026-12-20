@@ -24,7 +24,6 @@ export const siteConfig = {
     "Imbalanced Tabular Classification",
     "Enterprise Analytics",
     "Choice India",
-    "128,000 Records",
     "Power BI",
     "Zoho Analytics",
     "Universal AI University",
@@ -265,19 +264,6 @@ export const experiences = [
       "Developed frontend interfaces using HTML, CSS, JavaScript, and React."
     ]
   },
-  {
-    company: "Universal AI University & SMART Project",
-    role: "Head of Operations & Field Researcher",
-    period: "January 2025 – Present",
-    location: "Karjat / Mumbai, India",
-    badge: "Institutional Leadership",
-    color: "#3ad7ff",
-    highlights: [
-      "Directed ground operations and demographic data collection for rural educational technology integration initiatives across 15+ village communities.",
-      "Synthesized technical gap-analysis reports and logistical frameworks for administrative faculty stakeholders.",
-      "Led and coordinated student volunteer teams of 30+ members across field data validation and resource distribution."
-    ]
-  }
 ];
 
 export const journeyTimeline = [
@@ -285,19 +271,19 @@ export const journeyTimeline = [
     year: "2025–2026",
     title: "Academic Research & Peer-Reviewed Submissions",
     institution: "Scientific Journals & Academic Conferences",
-    details: "Authored 1 Journal Paper ('Explainable Hyperparameter Optimization for Imbalanced Tabular Classification') and 1 Conference Paper ('SHAP-Based Explainable Student Performance Prediction Using Random Forest, SVM, and Logistic Regression'). Both submitted and currently under peer review."
+    details: "Two research manuscripts are submitted and under review: one on explainable hyperparameter optimization for imbalanced tabular classification, and one on SHAP-based student performance prediction."
   },
   {
     year: "18 May–18 Jul 2026",
-    title: "Data Analyst & Business Analyst Intern",
+    title: "Business Analyst Intern",
     institution: "Choice India (The Joy of Earning)",
-    details: "Cleansed ~128K MakeMyTrip records; engineered 11 Power BI dashboards; authored ~3 reports/week using SQL & Zoho Analytics; supported AiSensy workflow automation."
+    details: "Worked on SQL-based analysis, Zoho Analytics dashboards and reporting workflows, MakeMyTrip-related analysis, and AiSensy automation exploration."
   },
   {
     year: "Apr–Jul 2025",
     title: "Technology & Innovation Intern",
     institution: "One Globe Build Con LLP",
-    details: "Engineered Scikit-learn ML workflows, analytical Power BI views, and React modular frontends."
+    details: "Worked with Python and machine-learning libraries alongside HTML, CSS, JavaScript, and React-based frontend development."
   },
   {
     year: "2024–2028",
@@ -350,13 +336,13 @@ export const leadership = [
     description: "Led sports-club activities, student participation, event planning, and coordination across university sports initiatives."
   },
   {
-    title: "National & State Level Basketball Athlete",
+    title: "Competitive Basketball Athlete & University Football Vice-Captain",
     org: "Competitive Varsity Athletics",
     badge: "Athletic Accolade",
     description: "Participated in competitive basketball at national level and represented university teams in sport."
   },
   {
-    title: "Event Head — Rush4Rush Intercollegiate Fest",
+    title: "Sports Event Operations & Leadership",
     org: "Universal AI University",
     badge: "Operations Head",
     description: "Contributed to planning and operations for university sports and student events, including futsal and campus tournaments."
