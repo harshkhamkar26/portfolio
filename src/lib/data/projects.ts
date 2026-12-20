@@ -227,13 +227,18 @@ export const projects: Project[] = [
   },
   {
     slug: "sports-analytics-research",
-    title: "Sports Analytics & Predictive Game Modeling",
-    subtitle: "IPL Pressure Index · Win Probability · Player Archetypes",
+    title: "Pressure-Based IPL Performance Analytics",
+    subtitle: "IPL Pressure Index · Win Probability · Clutch Repeatability · BBL Transfer",
     domain: "Analytics & ML",
     category: "Research",
     description: "A sports analytics research project focused on IPL match-situation pressure, calibrated win-probability modelling, player clutch-performance analysis, K-Means player archetypes, pace-versus-spin matchups, dot-ball momentum, and cross-league evaluation using BBL data.",
     tags: ["Sports Analytics", "Python", "Machine Learning", "Data Visualization"],
-    metrics: [],
+    metrics: [
+      { label: "IPL Matches", value: "1,243" },
+      { label: "Deliveries", value: "295,557" },
+      { label: "IPL Test ROC-AUC", value: "0.8155" },
+      { label: "BBL Transfer ROC-AUC", value: "0.8044" },
+    ],
     technologies: ["Python", "Pandas", "Scikit-Learn", "Streamlit", "Power BI"],
     challenges: [
       "Quantifying match-situation pressure from ball-by-ball cricket context.",
@@ -288,7 +293,11 @@ export const projects: Project[] = [
     category: "Agentic AI",
     description: "A cross-platform AI communication companion designed to help users rewrite and adapt messages in context without leaving the application where they are communicating. The repository documents web, browser-extension, and mobile/keyboard-oriented experiences, multilingual support, contextual tones, and model-routing work.",
     tags: ["Generative AI", "Multilingual AI", "Context-Aware Writing", "Model Routing", "Accessibility"],
-    metrics: [],
+    metrics: [
+      { label: "Backend Tests", value: "10 / 10" },
+      { label: "Offline Multilingual Cases", value: "18 / 18" },
+      { label: "Client Surfaces", value: "Web, Extension, Android" },
+    ],
     technologies: ["JavaScript", "TypeScript", "LLM APIs", "Streaming APIs"],
     challenges: [
       "Reducing the friction of switching between a communication app and a separate AI assistant.",
