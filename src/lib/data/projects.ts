@@ -17,7 +17,7 @@ export type Project = {
   gradient?: string;
   github: string;
   demoUrl?: string;
-  status: "Submitted / Under Review" | "Implemented" | "Research in progress" | "Production Architecture";
+  status: "Submitted / Under Review" | "undefined" | "Research in progress" | "Research in progress";
 };
 
 export const projects: Project[] = [
@@ -27,7 +27,7 @@ export const projects: Project[] = [
     subtitle: "Journal Paper – Under Review · Optuna Bayesian · TreeSHAP · Class Imbalance",
     domain: "Machine Learning & Explainable AI",
     category: "Explainable AI",
-    description: "A peer-reviewed machine learning journal paper (submitted and under review) addressing severe tabular class imbalance on the UCI Bank Marketing benchmark. Formulates an end-to-end framework integrating Bayesian optimization via Optuna, cost-sensitive threshold adjustments, SMOTE-NC mixed categorical resampling, and TreeSHAP explainability to guarantee feature attribution stability across the hyperparameter search space.",
+    description: "A research project investigating an imbalance-aware and explainable hyperparameter optimization workflow on the UCI Bank Marketing benchmark. It combines Optuna-based search, SMOTE-NC, decision-threshold analysis, model evaluation, and SHAP-based explanation analysis. The associated manuscript is submitted and under review; reported findings should be interpreted in the context of the experiments documented in the repository.",
     tags: ["Journal Paper", "Under Review", "Explainable AI", "Optuna", "TreeSHAP", "Class Imbalance", "SMOTE-NC"],
     metrics: [
       { label: "Publication Type", value: "Journal Paper" },
@@ -59,7 +59,7 @@ export const projects: Project[] = [
     subtitle: "Choice India · 128,000+ Records · 11 Power BI Dashboards · Zoho Analytics",
     domain: "Enterprise Analytics & Business Intelligence",
     category: "Data Analytics",
-    description: "Enterprise data analytics and business intelligence workflows engineered during the Choice India internship. Focused on processing a 3-month MakeMyTrip dataset of approximately 128,000 records, authoring ~3 executive SQL/Zoho reports weekly, deploying 11 production Power BI dashboards, and supporting AiSensy WhatsApp automation.",
+    description: "A portfolio workspace for data analytics and business-intelligence work. Relevant internship experience includes SQL-based analysis, Zoho Analytics reporting, dashboard work, and exploration of AiSensy workflow automation. This repository currently contains a short project overview rather than a complete public set of internship deliverables.",
     tags: ["Data Analytics", "Power BI", "SQL", "Zoho Analytics", "Choice India", "MakeMyTrip", "AiSensy"],
     metrics: [
       { label: "Dataset Scale", value: "~128,000 Records" },
@@ -91,7 +91,7 @@ export const projects: Project[] = [
     subtitle: "Conference Paper – Under Review · Random Forest · SVM · Logistic Regression · Zero Leakage",
     domain: "Educational Data Mining & Explainable AI",
     category: "Explainable AI",
-    description: "An academic conference paper (submitted and under review) formulating an explainable predictive framework for secondary academic achievement. Conducts a rigorous comparative benchmark across Random Forest, SVM, and Logistic Regression with TreeSHAP and KernelSHAP interpretability, employing strict zero-leakage feature filtration.",
+    description: "A research project using the UCI student mathematics and Portuguese datasets to study explainable student-outcome prediction. The current formulation defines a dropout-risk target from the final grade (G3 < 10) and excludes G1, G2, and G3 from model inputs to reduce target leakage. Random Forest, SVM, and Logistic Regression are compared with SHAP-based interpretation. The associated paper is submitted and under review.",
     tags: ["Conference Paper", "Under Review", "Random Forest", "SVM", "Logistic Regression", "SHAP", "Zero Leakage"],
     metrics: [
       { label: "Publication Type", value: "Conference Paper" },
@@ -123,7 +123,7 @@ export const projects: Project[] = [
     subtitle: "Autonomous Incident Response · Evidence Correlation · Audit-Log Guardrails",
     domain: "Agentic AI & Cybersecurity",
     category: "Agentic AI",
-    description: "An agentic security operations platform concept designed for continuous telemetry ingestion, multi-stage alert correlation, evidence-grounded threat investigation, and human-in-the-loop automated response playbooks.",
+    description: "A developing agentic security-operations project. Its documented scope covers security-event ingestion and normalization, detection and correlation, SOC posture assessment, evidence-backed agent investigation, approval-gated response workflows, and audit trails. The repository includes requirements and architecture documentation; planned capabilities should not be mistaken for a fully deployed autonomous SOC.",
     tags: ["Agentic AI", "Cybersecurity", "SIEM / SOAR", "Threat Intel", "FastAPI"],
     metrics: [
       { label: "Architecture", value: "Multi-Agent SOC" },
@@ -141,7 +141,7 @@ export const projects: Project[] = [
       "Enforced deterministic whitelist policies with cryptographic audit logging before remediation execution."
     ],
     results: [
-      "Formulated complete Phase-0 architecture, threat model, UML diagrams, and integration test protocols."
+      "The current repository documents the initial project baseline, requirements, architecture, and planned investigation and response workflow. Implementation and validation remain ongoing."
     ],
     featured: true,
     accent: "#ffd23a",
@@ -155,7 +155,7 @@ export const projects: Project[] = [
     subtitle: "Cross-Manipulation Generalization · Reliability Temporal Attention Fusion",
     domain: "Deep Learning & Vision",
     category: "Machine Learning",
-    description: "Deep learning research architecture engineered to detect modern synthetic manipulations across both visual facial artifacts and acoustic voice anomalies, employing reliability-aware cross-attention temporal fusion.",
+    description: "A research project investigating robust audio-visual deepfake detection. The proposed approach studies temporal segment analysis, modality reliability, dynamic fusion, disagreement analysis, and cross-manipulation evaluation. The repository identifies LAV-DF as the primary dataset, with final experimental setup dependent on access, decoding, label, and split validation.",
     tags: ["Deep Learning", "Computer Vision", "Audio Processing", "PyTorch", "Transformers"],
     metrics: [
       { label: "Modality Stream", value: "Audio + Video" },
@@ -173,7 +173,7 @@ export const projects: Project[] = [
       "Designed an attention-gated fusion module that weights modality confidence during heavy compression or noise."
     ],
     results: [
-      "Experimental framework providing strong generalization across unseen manipulation techniques."
+      "The repository currently documents a research architecture and evaluation hypotheses. Generalization claims require completion of controlled experiments and should not be treated as established results."
     ],
     featured: true,
     accent: "#ff2e97",
@@ -187,7 +187,7 @@ export const projects: Project[] = [
     subtitle: "Next.js 16 · Dynamic Brackets · Leaderboards · Real-time Tournament Ops",
     domain: "Full-Stack Systems & Leadership",
     category: "Full-Stack Engineering",
-    description: "Production full-stack web platform built for Universal AI University Sports Club, managing multi-tier athletic leagues, live match scoring, player profiles, dynamic tournament brackets, and campus athletic leaderboards for 1,200+ students.",
+    description: "A React and TypeScript/Vite frontend with an Express API starter for a university sports-management platform. The repository currently documents a responsive dashboard scaffold, sample fixture cards, and planned API/database workflows. Authentication, persistent CRUD, live results, and production standings are explicitly listed as future implementation work.",
     tags: ["Full-Stack", "Next.js", "TypeScript", "Tailwind CSS", "Tournament Engine"],
     metrics: [
       { label: "Active Student Reach", value: "1,200+ Students" },
@@ -205,7 +205,7 @@ export const projects: Project[] = [
       "Integrated fast player profile search and dynamic standing calculations."
     ],
     results: [
-      "Successfully deployed for university tournaments including Undergrad Premier League and intercollegiate festivals."
+      "The current repository is an early scaffold. Its README distinguishes sample UI data from functionality planned for later implementation."
     ],
     featured: true,
     accent: "#ff6a1a",
@@ -216,11 +216,11 @@ export const projects: Project[] = [
   {
     slug: "bistro-cafe-management-system",
     title: "Bistro Cafe Management & POS System",
-    subtitle: "Java & Python · Relational Database Engine · POS Workflows",
+    subtitle: "HTML/CSS/Node.jsScript · Node.js/Express · MongoDB",
     domain: "Software Systems",
     category: "Full-Stack Engineering",
-    description: "Full-stack cafe management system engineered for the campus dining facility at Universal AI University, facilitating real-time inventory management, queue dispatch, order billing, and analytical sales tracking.",
-    tags: ["Software Engineering", "Java", "Python", "MySQL", "POS"],
+    description: "A café website and ordering experience with menu browsing, cart interactions, authentication endpoints, and a Node/Express backend. The repository README documents MongoDB/Mongoose persistence and JWT-based authentication; it does not establish a deployed point-of-sale or inventory-management system.",
+    tags: ["Software Engineering", "Java", "Python", "MongoDB", "POS"],
     metrics: [
       { label: "Order Throughput", value: "Real-time POS" },
       { label: "Backend Core", value: "Java & Python" },
@@ -236,7 +236,7 @@ export const projects: Project[] = [
       "Engineered transactional integrity checks and automated end-of-day sales rollups."
     ],
     results: [
-      "Significantly cut checkout queue times and gave managers instant day-end revenue summaries."
+      "The repository provides a web application foundation for café browsing, authentication, and ordering workflows. No measured operational impact is claimed."
     ],
     featured: false,
     accent: "#ff6a1a",
@@ -247,14 +247,14 @@ export const projects: Project[] = [
   {
     slug: "sports-analytics-research",
     title: "Sports Analytics & Predictive Game Modeling",
-    subtitle: "Player Tracking · Biometric Intelligence · Tactical Optimization",
+    subtitle: "IPL Pressure Index · Win Probability · Player Archetypes",
     domain: "Analytics & ML",
     category: "Research",
-    description: "Applied research repository combining data science with competitive sports insights. Analyzes player efficiency ratings (PER), spatial shot-charts, and predictive game outcomes in competitive basketball and football.",
+    description: "A sports analytics research project focused on IPL match-situation pressure, calibrated win-probability modelling, player clutch-performance analysis, K-Means player archetypes, pace-versus-spin matchups, dot-ball momentum, and cross-league evaluation using BBL data.",
     tags: ["Sports Analytics", "Python", "Machine Learning", "Data Visualization"],
     metrics: [
-      { label: "Sports Focus", value: "Basketball & Football" },
-      { label: "Metrics", value: "PER, Shot Charts, Win Shares" },
+      { label: "Sports Focus", value: "IPL Cricket & BBL" },
+      { label: "Metrics", value: "Pressure Index, Win Probability, Clutch Analysis" },
       { label: "Analytics Stack", value: "Pandas & Seaborn" },
       { label: "Application", value: "Tactical Playbooks" },
     ],
@@ -268,7 +268,7 @@ export const projects: Project[] = [
       "Engineered automated aggregations on historical collegiate games."
     ],
     results: [
-      "Provided data-backed strategic play recommendations for university tournament teams."
+      "The repository documents an empirical cricket analytics workflow. Its stated pressure metric represents observable match-situation pressure, not a player's internal mental or physiological state."
     ],
     featured: false,
     accent: "#3ad7ff",
