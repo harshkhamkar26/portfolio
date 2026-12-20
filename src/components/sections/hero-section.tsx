@@ -103,7 +103,7 @@ export function HeroSection() {
             className="flex flex-wrap items-center gap-x-3 gap-y-1 mt-2 sm:mt-1 font-mono"
           >
             <span className="text-sm sm:text-2xl font-bold uppercase tracking-wider text-[#3ad7ff]">
-              AI/ML ENGINEER
+              APPLIED AI & ML
             </span>
             <span className="text-white/40">|</span>
             <span className="text-sm sm:text-2xl font-bold uppercase tracking-wider text-[#9dfc3f]">
@@ -111,7 +111,7 @@ export function HeroSection() {
             </span>
             <span className="text-white/40">|</span>
             <span className="text-sm sm:text-2xl font-bold uppercase tracking-wider text-[#ffd23a]">
-              FINANCIAL ANALYTICS
+              AGENTIC AI & DATA SYSTEMS
             </span>
           </motion.div>
 
@@ -122,7 +122,7 @@ export function HeroSection() {
             transition={{ delay: 0.4 }}
             className="mt-6 max-w-3xl font-mono text-xs sm:text-base leading-relaxed text-[#ece5d5]/90"
           >
-            Building explainable machine-learning systems, evidence-grounded AI agents and data-driven analytical solutions for complex financial and business problems.
+            Building explainable machine-learning projects, evidence-grounded AI applications, and data-driven software systems—while distinguishing implemented work from ongoing research.
           </motion.p>
         </div>
 
