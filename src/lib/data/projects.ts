@@ -62,7 +62,7 @@ export const projects: Project[] = [
     description: "A portfolio workspace for data analytics and business-intelligence work. Relevant internship experience includes SQL-based analysis, Zoho Analytics reporting, dashboard work, and exploration of AiSensy workflow automation. This repository currently contains a short project overview rather than a complete public set of internship deliverables.",
     tags: ["Data Analytics", "Power BI", "SQL", "Zoho Analytics", "Choice India", "MakeMyTrip", "AiSensy"],
     metrics: [],
-    technologies: ["Power BI", "DAX", "SQL", "Zoho Analytics", "Pandas", "AiSensy", "Excel VBA"],
+    technologies: ["Power BI", "SQL", "Zoho Analytics", "Excel", "Python", "AiSensy"],
     challenges: [
       "Preparing business data for consistent reporting and analysis.",
       "Presenting business metrics in a form that supports stakeholder review."
@@ -115,13 +115,13 @@ export const projects: Project[] = [
   {
     slug: "sentinel-x",
     title: "SENTINEL-X — Agentic SOC & Threat Investigation",
-    subtitle: "Autonomous Incident Response · Evidence Correlation · Audit-Log Guardrails",
+    subtitle: "Agentic SOC Architecture · Evidence-Grounded Investigation · Human Approval",
     domain: "Agentic AI & Cybersecurity",
     category: "Agentic AI",
     description: "A developing agentic security-operations project. Its documented scope covers security-event ingestion and normalization, detection and correlation, SOC posture assessment, evidence-backed agent investigation, approval-gated response workflows, and audit trails. The repository includes requirements and architecture documentation; planned capabilities should not be mistaken for a fully deployed autonomous SOC.",
     tags: ["Agentic AI", "Cybersecurity", "SIEM / SOAR", "Threat Intel", "FastAPI"],
     metrics: [],
-    technologies: ["Python", "FastAPI", "Agentic Systems", "Threat Intel APIs", "Graph Correlation", "Docker"],
+    technologies: ["Python", "Agentic AI", "Cybersecurity", "SIEM/SOAR Concepts", "Threat Modelling"],
     challenges: [
       "Severe analyst alert fatigue caused by thousands of un-correlated SIEM notifications daily.",
       "Unbounded autonomous action risks causing inadvertent network disruption."
@@ -178,7 +178,7 @@ export const projects: Project[] = [
     domain: "Full-Stack Systems & Leadership",
     category: "Full-Stack Engineering",
     description: "A React and TypeScript/Vite frontend with an Express API starter for a university sports-management platform. The repository currently documents a responsive dashboard scaffold, sample fixture cards, and planned API/database workflows. Authentication, persistent CRUD, live results, and production standings are explicitly listed as future implementation work.",
-    tags: ["Full-Stack", "Next.js", "TypeScript", "Tailwind CSS", "Tournament Engine"],
+    tags: ["Full-Stack", "React", "TypeScript", "Vite", "Express"],
     metrics: [],
     technologies: ["React", "TypeScript", "Vite", "Express", "REST APIs"],
     challenges: [
@@ -201,7 +201,7 @@ export const projects: Project[] = [
   {
     slug: "bistro-cafe-management-system",
     title: "Bistro Café Website & Ordering System",
-    subtitle: "HTML/CSS/Node.jsScript · Node.js/Express · MongoDB",
+    subtitle: "HTML/CSS/JavaScript · Node.js/Express · MongoDB",
     domain: "Software Systems",
     category: "Full-Stack Engineering",
     description: "A café website and ordering experience with menu browsing, cart interactions, authentication endpoints, and a Node/Express backend. The repository README documents MongoDB/Mongoose persistence and JWT-based authentication; it does not establish a deployed point-of-sale or inventory-management system.",
@@ -233,12 +233,7 @@ export const projects: Project[] = [
     category: "Research",
     description: "A sports analytics research project focused on IPL match-situation pressure, calibrated win-probability modelling, player clutch-performance analysis, K-Means player archetypes, pace-versus-spin matchups, dot-ball momentum, and cross-league evaluation using BBL data.",
     tags: ["Sports Analytics", "Python", "Machine Learning", "Data Visualization"],
-    metrics: [
-      { label: "Sports Focus", value: "IPL Cricket & BBL" },
-      { label: "Metrics", value: "Pressure Index, Win Probability, Clutch Analysis" },
-      { label: "Analytics Stack", value: "Pandas & Seaborn" },
-      { label: "Application", value: "Tactical Playbooks" },
-    ],
+    metrics: [],
     technologies: ["Python", "Pandas", "Scikit-Learn", "Streamlit", "Power BI"],
     challenges: [
       "Quantifying match-situation pressure from ball-by-ball cricket context.",
