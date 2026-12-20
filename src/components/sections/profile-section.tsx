@@ -82,7 +82,7 @@ export function ProfileSection() {
                   <span>PEER-REVIEWED XAI</span>
                 </div>
                 <div className="border border-white/10 bg-black/30 p-2">
-                  <span className="block text-[#9dfc3f] font-bold">128K+ DATA RECORDS</span>
+                  <span className="block text-[#9dfc3f] font-bold">SQL & BI WORKFLOWS</span>
                   <span>CHOICE INDIA INTERNSHIP</span>
                 </div>
               </div>
@@ -118,7 +118,7 @@ export function ProfileSection() {
                   I am an undergraduate engineer pursuing a B.Tech in Artificial Intelligence, Machine Learning &amp; Data Science at <strong className="text-white">Universal AI University, Mumbai</strong> (Current CGPA: <strong className="text-[#ffd23a]">8.17</strong>). My work bridges machine-learning research discipline with practical enterprise data analytics.
                 </p>
                 <p>
-                  During my internship at <strong className="text-white">Choice India (The Joy of Earning)</strong>, I processed an operational MakeMyTrip dataset exceeding <strong className="text-white">128,000 records</strong>, authored approximately three SQL/Zoho executive reports weekly, and built 11 production Power BI dashboards to track client KPIs. Previously at <strong className="text-white">One Globe Build Con LLP</strong>, I contributed to Scikit-learn machine learning workflows and modular React frontends.
+                  During my internship at <strong className="text-white">Choice India (The Joy of Earning)</strong>, I worked on SQL-based business analysis, Zoho Analytics dashboards and reporting, MakeMyTrip-related analysis, and AiSensy workflow automation exploration. Previously at <strong className="text-white">One Globe Build Con LLP</strong>, I worked across Python and machine-learning libraries alongside frontend development with HTML, CSS, JavaScript, and React.
                 </p>
                 <p>
                   In research, I have authored <strong className="text-[#3ad7ff]">two peer-reviewed papers currently under review</strong>—one Journal manuscript unifying Optuna Bayesian optimization with TreeSHAP stability for imbalanced tabular classification, and one Conference study delivering leak-free academic outcome predictions using ensemble and SVM architectures.
