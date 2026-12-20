@@ -109,6 +109,8 @@ export const tracks: TechnicalTrack[] = [
     skills: ["Agentic Tool Routing", "Function Calling", "Multi-Modal Audio-Visual Fusion", "Prompt Engineering", "Structured Output Parsing", "PyTorch Deep Learning"],
     applications: ["Agentic SOC Alert Correlation", "Cross-Manipulation Deepfake Defense", "Deterministic Tool Routing"],
     relatedProjects: [
+      { name: "Finance Intelligence Agent", slug: "finance-intelligence-agent" },
+      { name: "Vani AI Communication Assistant", slug: "vani-ai-assistant" },
       { name: "SENTINEL-X Agentic SOC", slug: "sentinel-x" },
       { name: "Multimodal Deepfake Detection", slug: "multimodal-deepfake-detection" }
     ],
@@ -122,11 +124,11 @@ export const tracks: TechnicalTrack[] = [
     accent: "#ffd23a",
     ink: "#1c1502",
     line: "Building web applications and software prototypes, with scope and implementation status described in each project repository.",
-    skills: ["Next.js & React 19", "TypeScript", "Tailwind CSS", "Relational MySQL", "Java & Python POS Engines", "RESTful Architecture"],
-    applications: ["Campus Sports Tournament Management", "Cashier Queue & Inventory POS", "Optimistic Real-Time UI Updates"],
+    skills: ["React", "Next.js", "TypeScript", "Tailwind CSS", "Node.js & Express", "REST APIs"],
+    applications: ["Sports-club digital experiences", "Web-based café ordering workflows", "Responsive application interfaces"],
     relatedProjects: [
       { name: "UAI Sports Club Platform", slug: "uai-sports-club-platform" },
-      { name: "Bistro Cafe Management & POS", slug: "bistro-cafe-management-system" }
+      { name: "Bistro Café Website & Ordering", slug: "bistro-cafe-management-system" }
     ],
     evidence: "Worked on university sports-club digital experiences and a café web application; some repositories remain prototypes or scaffolds."
   }
