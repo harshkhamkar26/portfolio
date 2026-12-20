@@ -17,7 +17,7 @@ export type Project = {
   gradient?: string;
   github: string;
   demoUrl?: string;
-  status: "Submitted / Under Review" | "undefined" | "Research in progress" | "Research in progress";
+  status: "Submitted / Under Review" | "Implemented" | "Research in progress" | "Production Architecture";
 };
 
 export const projects: Project[] = [
@@ -45,7 +45,7 @@ export const projects: Project[] = [
       "Generated trial-by-trial TreeSHAP global summary and local attribution waterfall plots to mathematically audit and verify feature importance stability."
     ],
     results: [
-      "Authored complete journal manuscript submitted and under peer review, establishing verifiable feature attribution stability under severe class imbalance."
+      "The repository contains the research workflow and supporting experiments; the manuscript is submitted and under review."
     ],
     featured: true,
     accent: "#9dfc3f",
@@ -64,21 +64,21 @@ export const projects: Project[] = [
     metrics: [],
     technologies: ["Power BI", "DAX", "SQL", "Zoho Analytics", "Pandas", "AiSensy", "Excel VBA"],
     challenges: [
-      "Cleansing and integrating disparate CRM, transactional travel records, and partner data streams with inconsistent schemas.",
-      "Delivering near-instant cross-filtering on 100k+ row tables for executive leadership across GIC, GFC, and MakeMyTrip."
+      "Preparing business data for consistent reporting and analysis.",
+      "Presenting business metrics in a form that supports stakeholder review."
     ],
     solutions: [
-      "Designed star-schema dimensional data models with optimized DAX measures and indexed SQL relational routines.",
-      "Engineered automated refresh pipelines and integrated AiSensy WhatsApp notification webhooks across client communication workflows."
+      "Used SQL and analytics tools for data analysis and reporting workflows.",
+      "Explored dashboarding and customer communication automation workflows."
     ],
     results: [
-      "Delivered 11 active production dashboards and reduced manual report compilation overhead by approximately 40%."
+      "Public repository currently contains a project overview; internship deliverables are not published here."
     ],
     featured: true,
     accent: "#ff6a1a",
     accentRgb: "255, 106, 26",
     github: "https://github.com/harshkhamkar26/-Data-Analytics-Projects",
-    status: "Implemented",
+    status: "Research in progress",
   },
   {
     slug: "student-performance-xai",
@@ -104,7 +104,7 @@ export const projects: Project[] = [
       "Benchmarked multiple model paradigms and constructed SHAP waterfall summaries revealing high-leverage intervention targets."
     ],
     results: [
-      "Authored conference paper under peer review; provided educators with early-warning intervention blueprints."
+      "The associated research manuscript is submitted and under review."
     ],
     featured: true,
     accent: "#3ad7ff",
@@ -120,20 +120,15 @@ export const projects: Project[] = [
     category: "Agentic AI",
     description: "A developing agentic security-operations project. Its documented scope covers security-event ingestion and normalization, detection and correlation, SOC posture assessment, evidence-backed agent investigation, approval-gated response workflows, and audit trails. The repository includes requirements and architecture documentation; planned capabilities should not be mistaken for a fully deployed autonomous SOC.",
     tags: ["Agentic AI", "Cybersecurity", "SIEM / SOAR", "Threat Intel", "FastAPI"],
-    metrics: [
-      { label: "Architecture", value: "Multi-Agent SOC" },
-      { label: "Investigation Mode", value: "Approval-Gated" },
-      { label: "Verification", value: "Audit-Log Reversible" },
-      { label: "Framework", value: "Python & FastAPI" },
-    ],
+    metrics: [],
     technologies: ["Python", "FastAPI", "Agentic Systems", "Threat Intel APIs", "Graph Correlation", "Docker"],
     challenges: [
       "Severe analyst alert fatigue caused by thousands of un-correlated SIEM notifications daily.",
       "Unbounded autonomous action risks causing inadvertent network disruption."
     ],
     solutions: [
-      "Structured agentic reasoning loops with strict read-only investigation phases.",
-      "Enforced deterministic whitelist policies with cryptographic audit logging before remediation execution."
+      "Documented an investigation workflow with evidence-backed findings and human approval.",
+      "Specified controlled response and audit-trail requirements for future implementation."
     ],
     results: [
       "The current repository documents the initial project baseline, requirements, architecture, and planned investigation and response workflow. Implementation and validation remain ongoing."
@@ -142,7 +137,7 @@ export const projects: Project[] = [
     accent: "#ffd23a",
     accentRgb: "255, 210, 58",
     github: "https://github.com/harshkhamkar26/SENTINEL-X",
-    status: "Production Architecture",
+    status: "Research in progress",
   },
   {
     slug: "multimodal-deepfake-detection",
@@ -164,8 +159,8 @@ export const projects: Project[] = [
       "Temporal desynchronization between speech phonemes and lip visemes under heavy network compression."
     ],
     solutions: [
-      "Engineered dual-stream feature extractors for mel-spectrogram harmonics and frame-level spatial cues.",
-      "Designed an attention-gated fusion module that weights modality confidence during heavy compression or noise."
+      "Proposed audio and visual feature analysis at temporal-segment level.",
+      "Outlined reliability-aware fusion and modality-disagreement analysis for evaluation."
     ],
     results: [
       "The repository currently documents a research architecture and evaluation hypotheses. Generalization claims require completion of controlled experiments and should not be treated as established results."
@@ -179,13 +174,13 @@ export const projects: Project[] = [
   {
     slug: "uai-sports-club-platform",
     title: "UAI Sports Club Management Platform",
-    subtitle: "Next.js 16 · Dynamic Brackets · Leaderboards · Real-time Tournament Ops",
+    subtitle: "React + TypeScript + Vite · Express API Starter · Sports Management",
     domain: "Full-Stack Systems & Leadership",
     category: "Full-Stack Engineering",
     description: "A React and TypeScript/Vite frontend with an Express API starter for a university sports-management platform. The repository currently documents a responsive dashboard scaffold, sample fixture cards, and planned API/database workflows. Authentication, persistent CRUD, live results, and production standings are explicitly listed as future implementation work.",
     tags: ["Full-Stack", "Next.js", "TypeScript", "Tailwind CSS", "Tournament Engine"],
     metrics: [],
-    technologies: ["Next.js", "React 19", "TypeScript", "Tailwind CSS", "Framer Motion", "REST APIs"],
+    technologies: ["React", "TypeScript", "Vite", "Express", "REST APIs"],
     challenges: [
       "Handling concurrent score submissions and bracket reorganizations during high-intensity campus tournaments.",
       "Designing a high-contrast mobile-first UI for students and referees on the court."
@@ -261,6 +256,62 @@ export const projects: Project[] = [
     github: "https://github.com/harshkhamkar26/Sports-Analytics-Research",
     status: "Research in progress",
   },
+  {
+    slug: "finance-intelligence-agent",
+    title: "Finance Intelligence Agent",
+    subtitle: "Evidence-Grounded Portfolio Analytics · AI Decision Support",
+    domain: "Agentic AI & Financial Analytics",
+    category: "Agentic AI",
+    description: "A finance-focused AI application developed for a PL Capital AI portfolio analytics assessment. The repository describes an explainable, evidence-grounded system for portfolio analysis and decision support, with a public application and API documentation.",
+    tags: ["Agentic AI", "Financial Analytics", "Portfolio Analysis", "FastAPI", "LLM"],
+    metrics: [],
+    technologies: ["Python", "FastAPI", "LLM APIs", "REST APIs"],
+    challenges: [
+      "Making financial analysis traceable to supporting evidence rather than relying on unsupported generated statements.",
+      "Presenting analytical outputs through a usable application and API."
+    ],
+    solutions: [
+      "Developed an application and API workflow for evidence-grounded portfolio analytics.",
+      "Published interactive API documentation alongside the deployed application."
+    ],
+    results: [
+      "A public application and API documentation are linked from the repository."
+    ],
+    featured: true,
+    accent: "#9dfc3f",
+    accentRgb: "157, 252, 63",
+    github: "https://github.com/harshkhamkar26/PL_agent",
+    demoUrl: "https://finance-intelligence-agent.vercel.app",
+    status: "Implemented",
+  },
+  {
+    slug: "vani-ai-assistant",
+    title: "Vani — Multilingual AI Communication Assistant",
+    subtitle: "Context-Aware Rewriting · Multilingual Communication · Model Routing",
+    domain: "Agentic AI & Human-Centred AI",
+    category: "Agentic AI",
+    description: "A cross-platform AI communication companion designed to help users rewrite and adapt messages in context without leaving the application where they are communicating. The repository documents web, browser-extension, and mobile/keyboard-oriented experiences, multilingual support, contextual tones, and model-routing work.",
+    tags: ["Generative AI", "Multilingual AI", "Context-Aware Writing", "Model Routing", "Accessibility"],
+    metrics: [],
+    technologies: ["JavaScript", "TypeScript", "LLM APIs", "Streaming APIs"],
+    challenges: [
+      "Reducing the friction of switching between a communication app and a separate AI assistant.",
+      "Adapting phrasing to language, relationship, tone, and accessibility needs."
+    ],
+    solutions: [
+      "Designed contextual rewriting workflows and multiple communication modes.",
+      "Explored streaming and complexity-aware model routing for responsive interactions."
+    ],
+    results: [
+      "The repository documents a multi-surface assistant and its intended capabilities; performance and language-quality claims require independent benchmarking."
+    ],
+    featured: true,
+    accent: "#3ad7ff",
+    accentRgb: "58, 215, 255",
+    github: "https://github.com/harshkhamkar26/vani_ai_assistant",
+    demoUrl: "https://vani-ai-companion.vercel.app/",
+    status: "Research in progress",
+  }
 ];
 
 export function getProject(slug: string): Project | undefined {
