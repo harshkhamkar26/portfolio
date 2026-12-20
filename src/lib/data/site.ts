@@ -11,7 +11,7 @@ export const siteConfig = {
   resumeUrl: "/resume.pdf",
   photoUrl: "/images/harsh-khamkar.jpg",
   institution: "Universal AI University, Mumbai",
-  degree: "B.Tech in Artificial Intelligence, Machine Learning & Data Science (Universal AI University · Expected 2028 · CGPA: 8.17)",
+  degree: "B.Tech Data Science (Universal AI University · Expected 2028 · CGPA: 8.17)",
   keywords: [
     "Harsh Khamkar",
     "AI/ML Engineer",
@@ -254,7 +254,7 @@ export const experiences = [
     ]
   },
   {
-    company: "One Globe Build Con LLP",
+    company: "One Globe Buildcon LLP",
     role: "Technology & Innovation Intern",
     period: "April 2025 – July 2025",
     location: "Nagpur, India",
@@ -284,7 +284,7 @@ export const journeyTimeline = [
   {
     year: "Apr–Jul 2025",
     title: "Technology & Innovation Intern",
-    institution: "One Globe Build Con LLP",
+    institution: "One Globe Buildcon LLP",
     details: "Worked with Python and machine-learning libraries alongside HTML, CSS, JavaScript, and React-based frontend development."
   },
   {
@@ -333,7 +333,7 @@ export const certifications = [
 export const leadership = [
   {
     title: "President — UAI Sports Club",
-    org: "Universal AI University (2025–2026)",
+    org: "Universal AI University (2026)",
     badge: "Executive Leadership",
     description: "Led sports-club activities, student participation, event planning, and coordination across university sports initiatives."
   },
