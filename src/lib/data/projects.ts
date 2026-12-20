@@ -17,7 +17,7 @@ export type Project = {
   gradient?: string;
   github: string;
   demoUrl?: string;
-  status: "Submitted / Under Review" | "Implemented" | "Research in progress" | "Production Architecture";
+  status: "Submitted / Under Review" | "Implemented" | "Research in progress";
 };
 
 export const projects: Project[] = [
@@ -182,12 +182,12 @@ export const projects: Project[] = [
     metrics: [],
     technologies: ["React", "TypeScript", "Vite", "Express", "REST APIs"],
     challenges: [
-      "Handling concurrent score submissions and bracket reorganizations during high-intensity campus tournaments.",
-      "Designing a high-contrast mobile-first UI for students and referees on the court."
+      "Defining a clear interface for sports-club activities, fixtures, and tournament information.",
+      "Separating sample dashboard content from future authenticated and database-backed workflows."
     ],
     solutions: [
-      "Engineered optimistic UI state updates and reactive tournament bracket trees.",
-      "Integrated fast player profile search and dynamic standing calculations."
+      "Created a responsive React and TypeScript dashboard scaffold.",
+      "Added an Express API starter and documented the planned data and API architecture."
     ],
     results: [
       "The current repository is an early scaffold. Its README distinguishes sample UI data from functionality planned for later implementation."
@@ -200,20 +200,21 @@ export const projects: Project[] = [
   },
   {
     slug: "bistro-cafe-management-system",
-    title: "Bistro Cafe Management & POS System",
+    title: "Bistro Café Website & Ordering System",
     subtitle: "HTML/CSS/Node.jsScript · Node.js/Express · MongoDB",
     domain: "Software Systems",
     category: "Full-Stack Engineering",
     description: "A café website and ordering experience with menu browsing, cart interactions, authentication endpoints, and a Node/Express backend. The repository README documents MongoDB/Mongoose persistence and JWT-based authentication; it does not establish a deployed point-of-sale or inventory-management system.",
-    tags: ["Software Engineering", "Java", "Python", "MongoDB", "POS"],
+    tags: ["Web Development", "Node.js", "Express", "MongoDB", "Authentication"],
     metrics: [],
     technologies: ["HTML5", "CSS3", "JavaScript", "Node.js", "Express", "MongoDB", "Mongoose"],
     challenges: [
-      "Synchronizing inventory depletion with active orders to prevent stock disparities during rush periods.",
-      "Designing atomic database transactions and an ergonomic cashier terminal interface."
+      "Providing a clear menu-browsing and ordering experience across screen sizes.",
+      "Connecting frontend authentication and cart workflows with backend services."
     ],
     solutions: [
-      "Engineered transactional integrity checks and automated end-of-day sales rollups."
+      "Built a responsive frontend with menu and cart interactions.",
+      "Documented Express authentication endpoints and MongoDB-backed persistence."
     ],
     results: [
       "The repository provides a web application foundation for café browsing, authentication, and ordering workflows. No measured operational impact is claimed."
@@ -238,14 +239,14 @@ export const projects: Project[] = [
       { label: "Analytics Stack", value: "Pandas & Seaborn" },
       { label: "Application", value: "Tactical Playbooks" },
     ],
-    technologies: ["Python", "Pandas", "Machine Learning", "Data Visualization"],
+    technologies: ["Python", "Pandas", "Scikit-Learn", "Streamlit", "Power BI"],
     challenges: [
-      "Capturing non-box-score defensive impact and possession momentum in predictive game algorithms.",
-      "Delivering reproducible feature sets for dynamic game pace variations."
+      "Quantifying match-situation pressure from ball-by-ball cricket context.",
+      "Evaluating probability calibration, player repeatability, and transfer to a second T20 league."
     ],
     solutions: [
-      "Modeled spatial shooting heatmaps and pace-adjusted efficiency coefficients.",
-      "Engineered automated aggregations on historical collegiate games."
+      "Built a pressure-index and win-probability research workflow using historical IPL match data.",
+      "Documented clutch-performance, player-archetype, matchup, and BBL transfer analyses."
     ],
     results: [
       "The repository documents an empirical cricket analytics workflow. Its stated pressure metric represents observable match-situation pressure, not a player's internal mental or physiological state."
