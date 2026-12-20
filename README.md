@@ -1,57 +1,79 @@
-# Harsh Khamkar — Portfolio
+# Harsh Khamkar — Applied Intelligence & Systems Lab
 
-World-class portfolio for **Harsh Khamkar** — Data Scientist, AI/ML Engineer, and Analytics Leader.
+Personal portfolio and project index for **Harsh Khamkar**, a B.Tech Data Science student at Universal AI University (expected graduation: 2028).
 
-## Tech Stack
+The portfolio presents work across applied AI, machine learning research, agentic systems, data analytics, and software engineering. Project status and claims are maintained in the source data and should be read alongside each linked repository.
 
-- **Next.js 16** (App Router) + TypeScript
-- **Tailwind CSS v4** + glassmorphism design system
-- **Framer Motion** + **GSAP** animations
-- **Three.js** / React Three Fiber / Drei (3D hero & skill spheres)
-- **Recharts** data visualizations
-- **MDX** ready for content
-- Full **SEO** + JSON-LD structured data
+**Live portfolio:** https://portfolio-tau-ebon-86.vercel.app/#depot  
+**GitHub profile:** https://github.com/harshkhamkar26
 
-## Getting Started
+## Portfolio direction
 
-> **Tip:** If `npm install` is very slow, move this folder **outside OneDrive** (e.g. `C:\dev\new_portfolio`) — synced folders often block `node_modules` writes.
+The portfolio is organized around four applied disciplines:
+
+1. **Trustworthy ML & Explainable AI** — model evaluation, imbalance-aware learning, optimization, and SHAP-based interpretation.
+2. **Agentic and Applied AI** — evidence-grounded decision support, autonomous-system architecture, and multilingual communication assistance.
+3. **Data & Business Intelligence** — SQL, data preparation, dashboarding, and business reporting.
+4. **Software and Product Engineering** — web applications, API-backed prototypes, and campus technology projects.
+
+The portfolio distinguishes implemented applications from research in progress, architecture proposals, and manuscripts under review.
+
+## Technology
+
+- Next.js 16 App Router
+- React 19 and TypeScript
+- Tailwind CSS v4
+- Framer Motion and GSAP
+- Three.js, React Three Fiber, and Drei
+- Recharts
+- ESLint and TypeScript
+
+## Run locally
+
+Requirements: a supported Node.js LTS release and npm.
 
 ```bash
-npm install --strict-ssl=false
+npm install
 npm run dev
 ```
 
-On university/corporate networks you may need `--strict-ssl=false` due to SSL inspection proxies.
+Open http://localhost:3000.
 
-Open [http://localhost:3000](http://localhost:3000).
-
-## Customize
-
-| File | What to update |
-|------|----------------|
-| `src/lib/data/site.ts` | Email, LinkedIn, GitHub, resume URL |
-| `src/lib/data/projects.ts` | Project copy, metrics, tech stack |
-| `src/lib/data/skills.ts` | Skill levels and categories |
-| `public/resume/Harsh_Khamkar_Resume.pdf` | Your actual resume PDF |
-
-## Resume
-
-Place your PDF at `public/resume/Harsh_Khamkar_Resume.pdf` for the download button.
-
-## Deploy
-
-Deploy to [Vercel](https://vercel.com):
+## Validate before deployment
 
 ```bash
+npm run lint
 npm run build
 ```
 
-## Features
+Resolve lint, type, and build errors before publishing. The build has not been represented as passing unless it has been run in the target environment.
 
-- Cinematic hero with interactive 3D neural network
-- Command palette (`⌘K` / `Ctrl+K`)
-- AI portfolio assistant
-- Project case studies with architecture diagrams
-- ATS-optimized resume page
-- GitHub Intelligence Center
-- AI & Analytics Lab dashboard
+## Content source files
+
+| File | Responsibility |
+|---|---|
+| src/lib/data/site.ts | Identity, navigation, profile, experience, leadership and research metadata |
+| src/lib/data/projects.ts | Project descriptions, status, technologies, links and featured work |
+| src/lib/data/skills.ts | Skill categories and evidence descriptions |
+
+When updating project content:
+
+- Link to the actual repository.
+- Use evidence-backed descriptions and metrics.
+- Mark research as research; do not present proposed features as implemented.
+- Keep manuscript status accurate (submitted / under review is not accepted or published).
+- Do not publish private internship data, credentials, or restricted datasets.
+- Avoid skill proficiency percentages unless they are backed by a defined assessment.
+
+## Resume
+
+The site references a resume asset under the public directory. Add or replace the PDF only with the latest approved resume and confirm the download route before deployment.
+
+## Deployment
+
+The repository is configured as a Next.js application and can be deployed to Vercel. Confirm the configured project root, environment variables, build output, and deployment status in the Vercel project before announcing a production update.
+
+## Maintainer
+
+**Harsh Khamkar**  
+[GitHub](https://github.com/harshkhamkar26) · [LinkedIn](https://www.linkedin.com/in/harsh-khamkar-b4a54a32a/)
