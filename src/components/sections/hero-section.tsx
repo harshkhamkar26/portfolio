@@ -70,7 +70,7 @@ export function HeroSection() {
 
           <div className="inline-flex items-center gap-1.5 border border-[#3ad7ff]/50 bg-[#3ad7ff]/10 px-3 py-1 font-mono text-[11px] font-bold uppercase tracking-wider text-[#3ad7ff]">
             <Sparkles size={12} />
-            <span>AI/ML & DATA SCIENCE ENGINEER</span>
+            <span>DATA SCIENCE UNDERGRADUATE</span>
           </div>
 
           <div className="inline-flex items-center gap-1.5 border border-[#ffd23a]/50 bg-[#ffd23a]/10 px-3 py-1 font-mono text-[11px] font-bold uppercase tracking-wider text-[#ffd23a]">
