@@ -67,7 +67,7 @@ export function DepotSection() {
           </div>
 
           <p className="max-w-md font-mono text-xs leading-relaxed text-[#ece5d5]/70">
-            Differentiated into formal academic research under peer review and verified open-source engineering implementations.
+            Browse research manuscripts, implemented applications, prototypes, and architecture work. Each entry identifies its current status and links to its source repository.
           </p>
         </div>
 
