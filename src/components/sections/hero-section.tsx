@@ -176,7 +176,7 @@ export function HeroSection() {
         >
           {[
             { tag: "01 // ACADEMIC RESEARCH", val: "2 Papers Under Review", sub: "Optuna Bayesian & SHAP Explainability" },
-            { tag: "02 // ENTERPRISE ANALYTICS", val: "128,000+ Records", sub: "Choice India · 11 Power BI Dashboards" },
+            { tag: "02 // BUSINESS ANALYTICS", val: "SQL & BI Workflows", sub: "Choice India · Zoho Analytics · Reporting" },
             { tag: "03 // ATHLETIC LEADERSHIP", val: "UAI Sports Club", sub: "President & Varsity Athlete" },
             { tag: "04 // DEGREE & CGPA", val: "Universal AI University", sub: "B.Tech AI/ML & Data Science · 8.17 CGPA" },
           ].map((item, idx) => (
