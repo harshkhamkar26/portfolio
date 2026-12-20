@@ -28,7 +28,7 @@ export const verifiedSkillsData: CategorizedSkillGroup[] = [
     description: "Foundational programming and algorithmic languages applied across production scripts and research pipelines.",
     skills: [
       { name: "Python", verification: "Primary language for research pipelines, ML models, and data manipulation." },
-      { name: "SQL", verification: "Complex relational queries, analytical joins, and window functions on 128K+ row datasets." },
+      { name: "SQL", verification: "Relational querying, joins, and analytical data preparation." },
       { name: "C++ (Basic)", verification: "Algorithmic data structures and foundational systems programming." },
     ],
   },
@@ -76,7 +76,7 @@ export const verifiedSkillsData: CategorizedSkillGroup[] = [
     accent: "#3ad7ff",
     description: "Quantitative analysis of enterprise financial datasets, operational transaction modeling, and client reporting metrics.",
     skills: [
-      { name: "Financial Data Modeling", verification: "Cleansed ~128K transaction records and analyzed client account ledgers at Choice India." },
+      { name: "Financial Data Modeling", verification: "Worked with business datasets and reporting workflows during the Choice India internship." },
       { name: "Operational Risk & KPIs", verification: "Revenue tracking, conversion funnel metrics, and SLA monitoring dashboards." },
       { name: "Statistical Aggregations", verification: "Moving averages, multi-dimensional cross-filtering, and variance analysis." },
       { name: "Quantitative Research Fundamentals", verification: "Statistical hypothesis formulation and repeatable empirical validation." },
@@ -100,8 +100,8 @@ export const verifiedSkillsData: CategorizedSkillGroup[] = [
     accent: "#ff6a1a",
     description: "Enterprise business intelligence dashboards, dimensional modeling, and developer tooling.",
     skills: [
-      { name: "Power BI", verification: "11 interactive production dashboards deployed at Choice India with complex DAX." },
-      { name: "Zoho Analytics", verification: "Automated C-suite reporting delivered at a ~3 reports/week cadence." },
+      { name: "Power BI", verification: "Used Power BI for business-intelligence and dashboarding practice." },
+      { name: "Zoho Analytics", verification: "Worked with Zoho Analytics dashboards and reporting workflows." },
       { name: "Excel (VBA)", verification: "Advanced spreadsheet modeling, pivot reconciliations, and macro routines." },
       { name: "Git & GitHub", verification: "Version control, collaborative pull requests, and open-source documentation." },
       { name: "REST APIs", verification: "HTTP endpoint consumption and JSON data synchronization." },
@@ -117,6 +117,5 @@ export const skillCategories: SkillCategory[] = verifiedSkillsData.map((g) => ({
   skills: g.skills.map((s) => ({
     name: s.name,
     verification: s.verification,
-    level: 90,
   })),
 }));
