@@ -3,7 +3,7 @@ export const siteConfig = {
   title: "AI/ML Engineer · Data Science Researcher · Enterprise Analytics",
   tagline: "Building explainable machine-learning systems, evidence-grounded AI agents and data-driven analytical solutions for complex financial and business problems.",
   location: "Mumbai, Maharashtra, India",
-  coords: "18.98° N, 72.82° E",
+  coords: "",
   email: "harshkhamkar26@gmail.com",
   phone: "+91 9326508918",
   linkedin: "https://www.linkedin.com/in/harsh-khamkar-b4a54a32a/",
@@ -47,10 +47,10 @@ export const stationStops = [
 ];
 
 export const labItems = [
-  { icon: "database" as const, value: 128000, label: "Records Processed (Choice India)" },
-  { icon: "chart" as const, value: 11, label: "Power BI Dashboards Deployed" },
+  { icon: "database" as const, value: 4, label: "Applied Project Domains" },
+  { icon: "chart" as const, value: 2, label: "Industry Internship Experiences" },
   { icon: "flask" as const, value: 2, label: "Research Papers Under Review" },
-  { icon: "brain" as const, value: 7, label: "Core Competency Domains" },
+  { icon: "brain" as const, value: 4, label: "Technical Project Tracks" },
 ];
 
 export type TechnicalTrack = {
@@ -82,7 +82,7 @@ export const tracks: TechnicalTrack[] = [
       { name: "Explainable Hyperparameter Optimization (Journal)", slug: "hyperparameter-optimization-xai" },
       { name: "Student Performance Prediction (Conference)", slug: "student-performance-xai" }
     ],
-    evidence: "2 peer-reviewed research papers submitted & under review; verified feature attribution stability under severe class imbalance."
+    evidence: "Two research manuscripts submitted and under review: one on explainable hyperparameter optimization and one on student-performance prediction."
   },
   {
     id: "data-bi",
@@ -91,13 +91,13 @@ export const tracks: TechnicalTrack[] = [
     long: "Data Engineering & Business Intelligence",
     accent: "#ff6a1a",
     ink: "#1d0c02",
-    line: "Translating 128,000+ enterprise financial and operational records into executive decision clarity through star-schema dimensional modeling, SQL ETL pipelines, and automated Power BI reporting.",
+    line: "Applying SQL, data preparation, business-intelligence tools, and dashboarding to turn operational data into clear business reporting.",
     skills: ["Power BI (DAX)", "Zoho Analytics", "SQL Pipeline Optimization", "Star Schema Dimensional Modeling", "Pandas & NumPy", "AiSensy Automation"],
     applications: ["Executive KPI Cockpits", "Financial Reconciliation Dashboards", "Operational SLA Monitoring", "Automated WhatsApp Reporting"],
     relatedProjects: [
       { name: "Enterprise BI & Data Operations", slug: "data-analytics-projects" }
     ],
-    evidence: "Preprocessed ~128K MakeMyTrip records; engineered 11 production Power BI dashboards at Choice India; ~3 reports delivered weekly."
+    evidence: "Worked on SQL analysis, Zoho Analytics dashboards and reporting workflows during the Choice India internship."
   },
   {
     id: "genai-agentic",
@@ -106,14 +106,14 @@ export const tracks: TechnicalTrack[] = [
     long: "Generative AI & Autonomous Agents",
     accent: "#3ad7ff",
     ink: "#04141c",
-    line: "Architecting autonomous agentic investigation loops, multi-modal audio-visual neural models, and secure tool routing pipelines with verifiable audit trails.",
+    line: "Exploring agentic investigation workflows, multilingual AI assistance, and multimodal research architectures, with implementation status documented separately for each project.",
     skills: ["Agentic Tool Routing", "Function Calling", "Multi-Modal Audio-Visual Fusion", "Prompt Engineering", "Structured Output Parsing", "PyTorch Deep Learning"],
     applications: ["Agentic SOC Alert Correlation", "Cross-Manipulation Deepfake Defense", "Deterministic Tool Routing"],
     relatedProjects: [
       { name: "SENTINEL-X Agentic SOC", slug: "sentinel-x" },
       { name: "Multimodal Deepfake Detection", slug: "multimodal-deepfake-detection" }
     ],
-    evidence: "Engineered multi-modal facial/acoustic deepfake detection model and agentic security triage loop with tamper-evident logs."
+    evidence: "SENTINEL-X documents an agentic SOC architecture; the multimodal deepfake repository records research hypotheses and evaluation plans."
   },
   {
     id: "systems-fullstack",
@@ -122,14 +122,14 @@ export const tracks: TechnicalTrack[] = [
     long: "Software Systems & Full-Stack Engineering",
     accent: "#ffd23a",
     ink: "#1c1502",
-    line: "Building high-performance web applications, dynamic bracket tournament engines, and ACID-compliant transaction databases for real-world campus and business operations.",
+    line: "Building web applications and software prototypes, with scope and implementation status described in each project repository.",
     skills: ["Next.js & React 19", "TypeScript", "Tailwind CSS", "Relational MySQL", "Java & Python POS Engines", "RESTful Architecture"],
     applications: ["Campus Sports Tournament Management", "Cashier Queue & Inventory POS", "Optimistic Real-Time UI Updates"],
     relatedProjects: [
       { name: "UAI Sports Club Platform", slug: "uai-sports-club-platform" },
       { name: "Bistro Cafe Management & POS", slug: "bistro-cafe-management-system" }
     ],
-    evidence: "Deployed campus athletic platform powering tournaments for 1,200+ students and atomic transaction POS system cutting checkout queues."
+    evidence: "Worked on university sports-club digital experiences and a café web application; some repositories remain prototypes or scaffolds."
   }
 ];
 
@@ -231,25 +231,25 @@ export const publications: Publication[] = [
 
 export const metrics = [
   { label: "Research Papers", value: "2", suffix: " Under Review" },
-  { label: "Enterprise Records", value: "128K+", suffix: " Cleansed" },
-  { label: "Production BI Dashboards", value: "11", suffix: " Deployed" },
+  { label: "Project Tracks", value: "4", suffix: " Core Areas" },
+  { label: "Graduation Target", value: "2028", suffix: " Expected" },
   { label: "Academic Standing", value: "8.17", suffix: " CGPA" },
 ];
 
 export const experiences = [
   {
     company: "Choice India (The Joy of Earning)",
-    role: "Data Analyst & Business Analyst Intern",
+    role: "Business Analyst Intern",
     period: "18 May 2026 – 18 July 2026",
     location: "Mumbai, India",
     badge: "Industry Internship",
     color: "#ff6a1a",
     highlights: [
-      "Processed and cleansed a 3-month operational MakeMyTrip dataset containing approximately 128,000 records using SQL and Python to ensure clean schemas for downstream analytics.",
-      "Analyzed financial and business datasets across key client accounts (GIC, GFC, and MakeMyTrip) using SQL queries and Zoho Analytics, delivering approximately 3 executive reports per week.",
-      "Designed, maintained, and deployed 11 interactive Power BI dashboards to track revenue, customer conversion, and operational business KPIs.",
-      "Assisted in configuring automated WhatsApp messaging and customer interaction workflows via AiSensy across B2B, B2C, and B2G pipelines.",
-      "Optimized recurring SQL query routines, slashing manual data compilation and reporting overhead by approximately 40%."
+      "Worked with SQL and business data to support data preparation, analysis, and reporting workflows.",
+      "Built and worked with Zoho Analytics reporting, including sales and MakeMyTrip-related dashboard work.",
+      "Worked on dashboarding and KPI-oriented business reporting; specific deployment counts are not published here.",
+      "Explored AiSensy WhatsApp automation and related workflow integrations.",
+      "Worked with SQL query tables and reporting workflows to support business analysis."
     ]
   },
   {
@@ -260,9 +260,9 @@ export const experiences = [
     badge: "Industry Internship",
     color: "#9dfc3f",
     highlights: [
-      "Engineered machine learning workflows involving structured data preprocessing, feature engineering, and model evaluation using Python and Scikit-learn.",
-      "Constructed analytical business dashboards and telemetry visualisations using Pandas, Matplotlib, Excel, and Power BI.",
-      "Developed responsive frontend interfaces and data presentation components using React.js, JavaScript, and Tailwind CSS."
+      "Worked with Python and machine-learning libraries including Scikit-learn as part of technology and innovation work."
+      "Worked on data handling and visualization alongside software development tasks."
+      "Developed frontend interfaces using HTML, CSS, JavaScript, and React."
     ]
   },
   {
@@ -347,32 +347,32 @@ export const leadership = [
     title: "President — UAI Sports Club",
     org: "Universal AI University (2025–2026)",
     badge: "Executive Leadership",
-    description: "Managing campus-wide athletic tournaments, committee budgets, venue logistics, and team operations for 1,000+ participating students."
+    description: "Led sports-club activities, student participation, event planning, and coordination across university sports initiatives."
   },
   {
     title: "National & State Level Basketball Athlete",
     org: "Competitive Varsity Athletics",
     badge: "Athletic Accolade",
-    description: "1st Prize Winner in Inter-College Basketball Championship. Applying high-pressure tactical composure, decisive execution, and athletic resilience to engineering sprints."
+    description: "Participated in competitive basketball at national level and represented university teams in sport."
   },
   {
     title: "Event Head — Rush4Rush Intercollegiate Fest",
     org: "Universal AI University",
     badge: "Operations Head",
-    description: "Directed technical stage logistics, intercollegiate sponsorships, and scheduling operations for major multi-university festival attendees."
+    description: "Contributed to planning and operations for university sports and student events, including futsal and campus tournaments."
   }
 ];
 
 export const verifiableEvidence = [
   {
     domain: "Financial & Enterprise Analytics",
-    metric: "128,000+ Records",
-    detail: "Cleansed and analyzed operational MakeMyTrip & Choice India datasets with SQL & Zoho Analytics."
+    metric: "Business Analytics",
+    detail: "Worked on SQL-based analysis, Zoho Analytics dashboards, and business reporting during the Choice India internship."
   },
   {
     domain: "Business Intelligence",
-    metric: "11 Dashboards",
-    detail: "Constructed 11 production Power BI views for executive KPI monitoring delivering ~3 reports/week."
+    metric: "BI & Reporting",
+    detail: "Worked with dashboarding and KPI reporting workflows; detailed public artifacts are being organized."
   },
   {
     domain: "Explainable AI Research",
@@ -381,28 +381,28 @@ export const verifiableEvidence = [
   },
   {
     domain: "Full-Stack & Systems Engineering",
-    metric: "1,200+ Active Reach",
-    detail: "Architected UAI Sports Club tournament engine and Bistro Cafe POS relational transaction database."
+    metric: "Sports Leadership",
+    detail: "Served in university sports leadership and contributed to sports-club digital projects."
   },
   {
     domain: "Academic Rigor",
-    metric: "8.17 CGPA",
-    detail: "B.Tech in Artificial Intelligence, Machine Learning & Data Science at Universal AI University."
+    metric: "B.Tech Data Science",
+    detail: "B.Tech Data Science student at Universal AI University; expected graduation in 2028."
   },
   {
     domain: "Executive Leadership",
-    metric: "Sports Club President",
-    detail: "Led 30+ member committees, organized major sports tournaments, and competed as a National basketball athlete."
+    metric: "Sports Club Leadership",
+    detail: "Sports Club President and university football team Vice-Captain; also participates in competitive basketball."
   }
 ];
 
 export const atsKeywords = [
-  { keyword: "Financial Data Analytics & SQL", evidence: "Processed 128K+ records at Choice India" },
+  { keyword: "Data Analytics & SQL", evidence: "SQL-based analysis and reporting workflows during Choice India internship" },
   { keyword: "Explainable AI (TreeSHAP & KernelSHAP)", evidence: "2 Research Papers Under Review" },
   { keyword: "Bayesian Optimization (Optuna)", evidence: "Journal Paper Benchmark Implementation" },
-  { keyword: "Power BI & DAX Dimensional Modeling", evidence: "11 Production Dashboards at Choice India" },
-  { keyword: "Agentic AI & Autonomous Systems", evidence: "SENTINEL-X Autonomous Cybersecurity Investigation Loop" },
+  { keyword: "Business Intelligence", evidence: "Zoho Analytics dashboarding and reporting work" },
+  { keyword: "Agentic AI & Autonomous Systems", evidence: "SENTINEL-X architecture and Finance Intelligence Agent project" },
   { keyword: "Python (NumPy, Pandas, Scikit-learn)", evidence: "Core Engineering Stack across Internships" },
   { keyword: "Class Imbalance & SMOTE-NC", evidence: "Bank Marketing Benchmark Formulation" },
-  { keyword: "Zoho Analytics & Automated Workflows", evidence: "Weekly C-Suite Reports & AiSensy Integrations" },
+  { keyword: "Zoho Analytics & Workflow Automation", evidence: "Dashboard and reporting work; AiSensy workflow exploration" },
 ];
