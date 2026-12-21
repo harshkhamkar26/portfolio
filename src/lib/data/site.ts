@@ -1,7 +1,7 @@
 export const siteConfig = {
   name: "Harsh Khamkar",
-  title: "Data Science Undergraduate · Applied AI & ML · Research",
-  tagline: "Exploring explainable machine learning, evidence-grounded AI applications, and data-driven software systems through research and practical projects.",
+  title: "Data Science Undergraduate · Applied AI · Trustworthy ML · AgriTech",
+  tagline: "Building explainable ML, evidence-grounded AI products and offline-first systems that connect data science to real-world problems — including agricultural intelligence for Indian farmers.",
   location: "Mumbai, Maharashtra, India",
   coords: "",
   email: "harshkhamkar26@gmail.com",
@@ -30,7 +30,13 @@ export const siteConfig = {
     "Mumbai",
     "Python",
     "Scikit-Learn",
-    "Next.js"
+    "Next.js",
+    "AgriTech",
+    "Offline-First PWA",
+    "Deterministic Agronomy",
+    "Farm Intelligence",
+    "FAO-56 Irrigation",
+    "Multilingual AI"
   ],
 };
 
@@ -125,10 +131,11 @@ export const tracks: TechnicalTrack[] = [
     ink: "#1c1502",
     line: "Building web applications and software prototypes, with scope and implementation status described in each project repository.",
     skills: ["React", "Next.js", "TypeScript", "Tailwind CSS", "Node.js & Express", "REST APIs"],
-    applications: ["Sports-club digital experiences", "Web-based café ordering workflows", "Responsive application interfaces"],
+    applications: ["Offline-first agricultural decision support", "Farm and plot management experiences", "Sports-club digital experiences", "Web-based café ordering workflows", "Responsive application interfaces"],
     relatedProjects: [
       { name: "UAI Sports Club Platform", slug: "uai-sports-club-platform" },
-      { name: "Bistro Café Website & Ordering", slug: "bistro-cafe-management-system" }
+      { name: "Bistro Café Website & Ordering", slug: "bistro-cafe-management-system" },
+      { name: "Mitti Mitra Farm Intelligence PWA", slug: "mitti-mitra" }
     ],
     evidence: "Worked on university sports-club digital experiences and a café web application; some repositories remain prototypes or scaffolds."
   }
