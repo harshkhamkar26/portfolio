@@ -22,6 +22,44 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "mitti-mitra",
+    title: "Mitti Mitra — Soil Friend",
+    subtitle: "Offline-First AgriTech · Deterministic Agronomy · Multilingual Farm Assistant",
+    domain: "Agricultural Intelligence & Applied AI",
+    category: "Full-Stack Engineering",
+    description: "Mitti Mitra v2 is a farmer-first, offline-capable agricultural intelligence PWA for India. The implemented product combines deterministic soil banding, crop suitability, FAO-56 irrigation calculations, regional fertilizer rules, crop calendars, weather with offline caching, multilingual Baburao local RAG, farm ledger and voice/text parsing, per-acre profitability, MSP and scheme references, and pest triage. Its Fastify API includes passwordless OTP foundations and provider adapters. The v3 roadmap proposes a plot-level Farm Digital Twin, evidence-backed action planning, satellite monitoring, climate-risk intelligence, FPO workflows and traceability; these proposed capabilities are not presented as implemented.",
+    tags: ["AgriTech", "Offline-First PWA", "Explainable Decision Support", "Deterministic Agronomy", "Marathi AI", "Farm Finance", "React", "Fastify"],
+    metrics: [
+      { label: "Automated Tests", value: "26 / 26 passing" },
+      { label: "Baburao Retrieval Evaluation", value: "30 / 30 passing" },
+      { label: "Initial JS Bundle", value: "131.82 KB gzip" },
+      { label: "Production Dependency Audit", value: "0 vulnerabilities" }
+    ],
+    technologies: ["React", "TypeScript", "Vite", "Tailwind CSS", "Fastify", "Zod", "Dexie", "IndexedDB", "Workbox", "Vitest", "PostgreSQL", "FAO-56"],
+    challenges: [
+      "Avoiding unsupported agricultural advice, fabricated prices and misleading weather or diagnostic outputs in a consequential farmer-facing product.",
+      "Keeping core farm workflows usable during intermittent connectivity while preserving source provenance and clear data freshness.",
+      "Combining agricultural calculations, multilingual assistance and market/financial workflows without allowing generated text to override validated calculations."
+    ],
+    solutions: [
+      "Built a deterministic, network-independent agronomy package for units, soil, crop suitability, irrigation, fertilizer rules, calendars and farm analytics.",
+      "Implemented an offline-first React PWA with IndexedDB caching, local Baburao retrieval, multilingual interfaces and farmer-confirmed ledger parsing.",
+      "Added source-dated reference data, provider adapters, API security controls, production mock-provider restrictions and a documented v3 architecture roadmap."
+    ],
+    results: [
+      "The v2 PWA is publicly deployed and its repository documents the implemented workflows and limitations.",
+      "The reported baseline includes 26 passing unit/security tests, 30 passing Baburao retrieval evaluations, a 131.82 KB gzip initial JavaScript bundle and zero production dependency audit findings.",
+      "The v3 roadmap is explicitly separated from deployed v2 functionality; satellite monitoring, Digital Twin and advanced AI modules require further implementation and validation."
+    ],
+    featured: true,
+    accent: "#79AD44",
+    accentRgb: "121, 173, 68",
+    gradient: "linear-gradient(135deg, #1F5127 0%, #6D4934 100%)",
+    github: "https://github.com/harshkhamkar26/mitti-mitra",
+    demoUrl: "https://mitti-mitra-gamma.vercel.app",
+    status: "Implemented",
+  },
+  {
     slug: "hyperparameter-optimization-xai",
     title: "Explainable Hyperparameter Optimization for Imbalanced Tabular Classification",
     subtitle: "Journal Paper – Under Review · Optuna Bayesian · TreeSHAP · Class Imbalance",
