@@ -9,12 +9,13 @@ The portfolio presents work across applied AI, machine learning research, agenti
 
 ## Portfolio direction
 
-The portfolio is organized around four applied disciplines:
+The portfolio is organized around five applied disciplines:
 
 1. **Trustworthy ML & Explainable AI** — model evaluation, imbalance-aware learning, optimization, and SHAP-based interpretation.
 2. **Agentic and Applied AI** — evidence-grounded decision support, autonomous-system architecture, and multilingual communication assistance.
 3. **Data & Business Intelligence** — SQL, data preparation, dashboarding, and business reporting.
 4. **Software and Product Engineering** — web applications, API-backed prototypes, and campus technology projects.
+5. **AgriTech & Farm Intelligence** — offline-first agricultural decision support, deterministic agronomy, soil/crop workflows, farm finance and multilingual farmer assistance.
 
 The portfolio distinguishes implemented applications from research in progress, architecture proposals, and manuscripts under review.
 
