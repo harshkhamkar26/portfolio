@@ -18,6 +18,12 @@ The portfolio is organized around four applied disciplines:
 
 The portfolio distinguishes implemented applications from research in progress, architecture proposals, and manuscripts under review.
 
+## Featured product: Mitti Mitra
+
+[Mitti Mitra — Soil Friend](https://mitti-mitra-gamma.vercel.app) is a deployed, farmer-first, offline-capable agricultural intelligence PWA for India. Its implemented v2 includes deterministic agronomy, soil and crop workflows, FAO-56 irrigation calculations, weather caching, multilingual local RAG, farm ledger and profitability tools, MSP/scheme references, and pest triage. The [public repository](https://github.com/harshkhamkar26/mitti-mitra) documents the implementation, tests, data sources and limitations.
+
+The v3 direction includes a Farm Digital Twin, evidence-backed action planning, satellite crop observations, climate-risk intelligence, FPO workflows and produce traceability. These are roadmap capabilities, not claims about the currently deployed v2 product.
+
 ## Technology
 
 - Next.js 16 App Router
