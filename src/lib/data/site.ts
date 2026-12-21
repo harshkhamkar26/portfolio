@@ -42,7 +42,7 @@ export const siteConfig = {
 
 export const stationStops = [
   { id: "hero", no: "01", name: "ORIGIN", label: "Hero Terminal" },
-  { id: "tracks", no: "02", name: "TRACKS", label: "4 Core Disciplines" },
+  { id: "tracks", no: "02", name: "TRACKS", label: "5 Core Disciplines" },
   { id: "showcase", no: "03", name: "FLAGSHIP", label: "Flagship 3D Orbit" },
   { id: "depot", no: "04", name: "DEPOT", label: "Research & Code Fleet" },
   { id: "about", no: "05", name: "PROFILE", label: "Engineer Profile" },
@@ -52,7 +52,7 @@ export const stationStops = [
 ];
 
 export const labItems = [
-  { icon: "database" as const, value: 4, label: "Applied Project Domains" },
+  { icon: "database" as const, value: 5, label: "Applied Project Domains" },
   { icon: "chart" as const, value: 2, label: "Industry Internship Experiences" },
   { icon: "flask" as const, value: 2, label: "Research Papers Under Review" },
   { icon: "brain" as const, value: 4, label: "Technical Project Tracks" },
@@ -131,13 +131,27 @@ export const tracks: TechnicalTrack[] = [
     ink: "#1c1502",
     line: "Building web applications and software prototypes, with scope and implementation status described in each project repository.",
     skills: ["React", "Next.js", "TypeScript", "Tailwind CSS", "Node.js & Express", "REST APIs"],
-    applications: ["Offline-first agricultural decision support", "Farm and plot management experiences", "Sports-club digital experiences", "Web-based café ordering workflows", "Responsive application interfaces"],
+    applications: ["Sports-club digital experiences", "Web-based café ordering workflows", "Responsive application interfaces"],
     relatedProjects: [
       { name: "UAI Sports Club Platform", slug: "uai-sports-club-platform" },
-      { name: "Bistro Café Website & Ordering", slug: "bistro-cafe-management-system" },
-      { name: "Mitti Mitra Farm Intelligence PWA", slug: "mitti-mitra" }
+      { name: "Bistro Café Website & Ordering", slug: "bistro-cafe-management-system" }
     ],
     evidence: "Worked on university sports-club digital experiences and a café web application; some repositories remain prototypes or scaffolds."
+  },
+  {
+    id: "agritech",
+    no: "05",
+    name: "AGRITECH",
+    long: "Agricultural Intelligence & Offline-First Systems",
+    accent: "#79AD44",
+    ink: "#10200f",
+    line: "Building farmer-first agricultural decision support that combines deterministic agronomy, offline-capable product engineering, traceable data sources and multilingual assistance.",
+    skills: ["Deterministic Agronomy", "Offline-First PWA", "Soil & Crop Analysis", "FAO-56 Irrigation", "Evidence Provenance", "Multilingual AI"],
+    applications: ["Farm and plot record systems", "Soil, crop and irrigation decision support", "Farm ledger and market calculations", "Offline agricultural workflows"],
+    relatedProjects: [
+      { name: "Mitti Mitra — Soil Friend", slug: "mitti-mitra" }
+    ],
+    evidence: "Mitti Mitra v2 is a deployed agricultural intelligence PWA. Farm Digital Twin, satellite monitoring, advanced climate risk and FPO workflows are documented as v3 roadmap items, not completed capabilities."
   }
 ];
 
